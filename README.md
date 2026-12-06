@@ -3,4 +3,4 @@ Celestial Observatory is an AI-powered space image analysis app that helps curio
 
 Each result includes a confidence score, scientific context, and astronomical details to support further discovery. It’s an approachable way to explore space imagery, learn the science behind celestial objects, and let AI help guide the journey.
 
-
+Access it here: https://celestialobservatory.base44.app/ 
